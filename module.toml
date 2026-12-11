@@ -1,10 +1,10 @@
 schema = 1
 id = "time_settings"
 name = "时间设置"
-version = "0.1.0"
+version = "0.2.0"
 license = "Apache-2.0"
 entry = "cube_plugin"
 sdk_abi = 1
-host_min_size = 20
+host_min_size = 104
 targets = ["p67-3.101.043", "n67-3.1.190"]
-capabilities = ["ui.cube.page_layout"]
+capabilities = ["ui.cube.page_layout", "system.calendar", "input.numeric"]
